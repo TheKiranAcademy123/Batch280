@@ -15,6 +15,7 @@ public class LoginPageTestCases extends BaseClass{
 		login.enterPassword("Iranna@123");
 		login.clickLigin();
                 System.out.println("validate Login Page");
+		       System.out.println("Ypur are developed wrong login");
 		
 		Assert.assertEquals(driver.getTitle(), "Welcome to the dashboard !!");
 	}
